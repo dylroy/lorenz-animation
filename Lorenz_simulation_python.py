@@ -7,7 +7,7 @@ system of ordinary differential equations
 Integration function created with lots of help from 
 Steve Brunton's YouTube channel, incorporation of functions into
 an animation scheme with changeable Lorenz parameters was done 
-by Dylan Roy.
+by Dylan Roy-Leo.
 """
 
 #Import required modules

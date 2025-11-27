@@ -10,7 +10,8 @@ requires-python = ">=3.13"
 dependencies = [
     "numpy (>=2.3.4,<3.0.0)",
     "matplotlib (>=3.10.7,<4.0.0)",
-    "scipy (>=1.16.2,<2.0.0)"
+    "scipy (>=1.16.2,<2.0.0)",
+    "manim (>=0.19.0,<0.20.0)"
 ]
 
 
